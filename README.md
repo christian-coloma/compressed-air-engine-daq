@@ -54,9 +54,19 @@ Teensy 4.1 data acquisition firmware for a compressed air engine (load cell, rot
    - `Encoder` by Paul Stoffregen
    - `Adafruit_ADS1X15` by Adafruit
    - `Wire` by Arduino is built in with Teensy Board support
-     
+3. When prompted to install dependencies (**Adafruit BusIO**), click **Install all**.
+
+### 3. Verify the setup
+
+1. Plug in the Teensy with a USB **data** cable.
+2. Open a sketch from this repo (for example `scale/scale.ino`).
+3. Check **Tools > Board** is **Teensy 4.1** and **Tools > Port** shows your Teensy.
+4. Click **Upload** (the right arrow). If the Teensy Loader window appears, press the button on the board if it doesn't upload by itself.
+5. Open **Tools > Serial Monitor** (`Ctrl + Shift + M`).
+6. You should see sensor readings printing. If the Serial Monitor shows a baud rate dropdown, set it to **9600**.
+
 > [!TIP]
-> After installing, open the Serial Monitor at **9600 baud** to verify output.
+> Blank monitor? Make sure a sketch is uploaded, the correct port is selected, and the cable carries data. "HX711 not ready" means a wiring or power problem.
 
 ## Repository Structure
 - `/scale`: load cell test sketch
